@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>게임 분석 스터디 | 김남욱 포트폴리오</title>
+<meta name="description" content="5명이 격주로 게임 하나를 정해 분석하고 서로 피드백하는 게임 분석 스터디 켠김에 분석까지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+
+<nav class="nav" aria-label="섹션 메뉴">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">← 프로젝트 목록</a>
+    <div class="nav-links">
+      <a href="#how">진행 방식</a>
+      <a href="#history">분석 이력</a>
+      <a href="#feedback">피드백 사례</a>
+      <a href="#learned">배운 점</a>
+    </div>
+    <button class="theme-btn" id="themeBtn" type="button">테마</button>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero">
+    <p class="role">게임 분석 스터디</p>
+    <h1>켠김에 분석까지</h1>
+    <p class="lead"><b>취업을 위한 최신 게임 경험과 분석</b>을 목적으로 모인 5인 스터디입니다. 출시 6개월 이내의 게임을 회차마다 다른 장르로 골라 함께 플레이하고, 각자 분석한 뒤 서로 피드백합니다.</p>
+    <dl class="facts">
+      <div><dt>목적</dt><dd>취업을 위한 최신 게임 경험과 분석</dd></div>
+      <div><dt>기간</dt><dd>2026.08 ~ 진행 중</dd></div>
+      <div><dt>인원</dt><dd>5명</dd></div>
+      <div><dt>주기</dt><dd>주 1편 원칙, 프로젝트 기간에는 약 2주에 1편</dd></div>
+      <div><dt>결과물</dt><dd>분석 문서 PDF, 서로 남긴 피드백</dd></div>
+    </dl>
+  </header>
+
+  <section class="sec" id="how">
+    <div class="rail">
+      <h2>진행 방식</h2>
+      <p class="one">어떤 게임을 고를지부터 규칙으로 정해 두었습니다.</p>
+    </div>
+    <div class="body">
+      <div class="figs">
+        <figure class="fig wide">
+          <ol class="flow" aria-label="진행 방식: 후보 올리기, 투표, 각자 분석, 상호 피드백">
+            <li><b>1</b><span>후보 올리기<small>출시 6개월 이내, 다른 장르</small></span></li>
+            <li><b>2</b><span>게임 결정<small>월요일, 투표</small></span></li>
+            <li><b>3</b><span>각자 분석<small>월~금, 문서로 정리</small></span></li>
+            <li class="end"><b>4</b><span>상호 피드백<small>금~일, 디스코드에서</small></span></li>
+          </ol>
+          <figcaption><b>한 회차의 흐름</b>월요일에 게임을 정하고, 금요일까지 분석한 뒤 주말에 피드백합니다.</figcaption>
+        </figure>
+        <figure class="fig">
+          <img src="assets/img/study_candidates.png" alt="디스코드 포럼에 올라온 게임 후보 목록. 신데리아, Vholume, 이세카이 게이트, 랜덤다이스2, Machine Party, 쿠키런: 크럼블" loading="lazy">
+          <figcaption><b>후보 올리기</b>각자 분석하고 싶은 게임을 장르 태그, 출시 정보, 한 줄 개요와 함께 올립니다.</figcaption>
+          <ul class="rules-list">
+            <li><b>최신 게임</b>출시 6개월 이내의 게임, 최신 트렌드 게임을 원칙으로 합니다.</li>
+            <li><b>다른 장르</b>매 회차 장르를 바꿔 폭넓게 플레이하고 분석합니다.</li>
+          </ul>
+        </figure>
+        <figure class="fig">
+          <img src="assets/img/study_vote.png" alt="3회차 게임 결정 투표. 낚시 방법 4표, Boombanana! 4표, Vholume 1표, Machine Party 1표" loading="lazy">
+          <figcaption><b>게임 결정</b>후보 중 두 게임을 골라 투표합니다. 3회차에는 How To Fish(낚시 방법)와 Boombanana!가 4표씩 받았습니다.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="history">
+    <div class="rail">
+      <h2>분석 이력</h2>
+      <p class="one">제가 쓴 분석 문서입니다. 누르면 PDF가 열립니다.</p>
+    </div>
+    <div class="body">
+      <div class="figs">
+        <figure class="fig wide">
+          <table class="hist">
+            <thead><tr><th>날짜</th><th>게임</th><th>분석 주제</th><th>문서</th></tr></thead>
+            <tbody>
+              <tr><td>2026.08</td><td>쿠키런: 크럼블</td><td>방치형 RPG의 BM 구조</td><td><a href="https://drive.google.com/file/d/1GlFA5Kojf6aIpXFijgh-aluu63-M0U-4/view">PDF</a></td></tr>
+              <tr><td>2026.09</td><td>신데리아</td><td>반복 플레이를 만드는 구조</td><td><a href="https://drive.google.com/file/d/1p6GNyYZ78OUWlfrWahKa-82fWvCZQHax/view">PDF</a></td></tr>
+              <tr><td>2026.10</td><td>How To Fish</td><td>프렌드슬롭 장르의 흥행 요인</td><td><a href="https://drive.google.com/file/d/1H2FDxrl3AlNfDPY8KyJv_YBI1qdkQ85L/view">PDF</a></td></tr>
+              <tr><td>2026.10</td><td>BigWalk</td><td>소통 설계와 비주얼 대비</td><td><a href="https://drive.google.com/file/d/1tpV_XFgXqVDl8EOP5i4e48VBc0e--9H-/view">PDF</a></td></tr>
+            </tbody>
+          </table>
+          <figcaption><b>지금까지 다룬 게임</b>방치형 RPG의 BM부터 협동 파티 게임까지, 장르를 바꿔 가며 골랐습니다.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="feedback">
+    <div class="rail">
+      <h2>피드백 사례</h2>
+      <p class="one">받은 피드백은 지난 문서를 고치는 대신 다음 문서에 반영합니다.</p>
+      <ul class="meta"><li>쿠키런 → 신데리아 → How To Fish</li></ul>
+    </div>
+    <div class="body">
+      <p class="summary">우리는 아직 현업자가 아닌 취업 준비생이라, 서로의 의견이 언제나 맞지는 않습니다. 그래서 피드백을 받으면 지난 문서를 바로 고치기보다, <b>납득한 부분을 다음 분석에 반영</b>합니다. 세 편을 거치며 구조, 근거, 가독성을 차례로 채웠습니다.</p>
+      <div class="figs">
+        <figure class="fig wide">
+          <ol class="flow" aria-label="피드백 반영 흐름: 쿠키런 분석은 구조가 아쉬웠고, 신데리아에서 구조와 근거가 잡혔지만 가독성이 약했고, How To Fish에서 가독성을 보완">
+            <li><b>1</b><span>쿠키런: 크럼블<small>구조가 아쉽다</small></span></li>
+            <li><b>2</b><span>신데리아<small>구조, 근거 개선 / 가독성 약함</small></span></li>
+            <li class="end"><b>3</b><span>How To Fish<small>그림과 표로 가독성 보완</small></span></li>
+          </ol>
+          <figcaption><b>세 편의 흐름</b>앞 문서에서 받은 피드백이 다음 문서의 목표가 됩니다.</figcaption>
+        </figure>
+
+        <figure class="fig wide">
+          <img src="assets/img/study_cookierun_pages.png" alt="쿠키런: 크럼블 BM 분석 문서의 첫 세 쪽. 문서 개요, 핵심 코어 루프, BM의 종류" loading="lazy">
+          <figcaption><b>1. 쿠키런: 크럼블 BM 분석 (2026.08)</b>목차 없이 BM의 종류를 여러 쪽에 걸쳐 나열하는 형태였고, 분석의 구조가 아쉽다는 피드백을 받았습니다.</figcaption>
+        </figure>
+
+        <figure class="fig wide">
+          <img class="narrow" src="assets/img/study_feedback_cinderia.png" alt="신데리아 분석에 받은 피드백. 장점은 깔끔해진 템플릿, 챕터별로 드러난 주제, 근거와 설득력. 단점은 사진과 표가 없어 가독성이 약하다는 것" loading="lazy">
+          <figcaption><b>2. 신데리아 반복 플레이 분석 (2026.09)</b>챕터별로 주제를 나누는 템플릿을 정했고, 템플릿이 깔끔해지고 근거와 설득력이 좋아졌다는 평가를 받았습니다. 대신 사진과 표가 없어 가독성이 약하다는 의견이 공통으로 나왔습니다.</figcaption>
+        </figure>
+
+        <figure class="fig wide">
+          <img src="assets/img/study_howtofish_pages.png" alt="How To Fish 분석 문서의 두 쪽. 게임 장면 그림과 핵심 루프를 정리한 표" loading="lazy">
+          <div class="quotes" aria-label="How To Fish 분석에 받은 피드백">
+            <blockquote>글의 구조와 논리 측면에서 굉장히 견고하게 구성되어 있다는 느낌이 들었습니다. 게임 시장과 흥행 요소를 분석하는 데서 그치지 않고, 한계점까지 언급한 부분이 좋았습니다.</blockquote>
+            <blockquote>다양한 인용구와 경쟁 게임을 예로 들어 객관적인 근거를 잘 달아 주신 점이 눈에 띄었습니다. 흥행 이유를 하나로 좁히지 않고 여러 측면에서 근거를 제시해 글의 신뢰도가 훨씬 높아졌다고 생각해요.</blockquote>
+            <blockquote>수치마다 출처를 달고, 신뢰하기 어려운 자료는 이유를 밝혀 제외하거나 근거를 꼼꼼히 다룬 점이 좋았습니다. 발표 자료로 활용해도 될 만큼 탄탄했습니다.</blockquote>
+          </div>
+          <figcaption><b>3. How To Fish 흥행 요인 분석 (2026.10)</b>목차와 챕터 구성은 그대로 두고, 게임 장면과 표를 넣어 가독성을 보완했습니다. 처음 아쉬웠던 구조부터 근거와 출처까지 단단하다는 평가를 받았습니다.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="learned">
+    <div class="rail">
+      <h2>배운 점</h2>
+    </div>
+    <div class="body">
+      <div class="learned">
+        <div>
+          <h3>다양한 시각</h3>
+          <p>서로 분석한 내용을 공유하면서 같은 게임도 여러 시각에서 바라볼 수 있었습니다. 나와 전혀 다른 지점을 짚는 색다른 분석을 보는 것 자체도 흥미로웠습니다.</p>
+        </div>
+        <div>
+          <h3>나의 강점</h3>
+          <p>피드백에서는 늘 분석의 근거가 탄탄하다는 평가를 받았습니다. 이를 통해 근거를 갖춰 설명하는 것이 제가 잘하는 일이라는 것을 알게 되었습니다.</p>
+        </div>
+        <div>
+          <h3>보완할 점</h3>
+          <p>한 가지 시야에 매몰되어 실수할 때도 있었습니다. BigWalk 분석에서는 객관성에 치중한 나머지 리뷰를 근거로 많이 들었고, 실제 플레이 경험 중심으로 구성했으면 좋겠다는 피드백을 받았습니다. 이런 부분도 서로의 피드백으로 잡아내고 보완할 수 있었습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="inner">켠김에 분석까지는 5명이 함께하는 스터디입니다. 이 페이지에는 제가 쓴 분석과 제가 받은 피드백만 정리했고, 다른 멤버의 이름은 가렸습니다.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

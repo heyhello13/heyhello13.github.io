@@ -365,3 +365,39 @@ footer .inner { max-width: var(--max); margin: 0 auto; padding: 24px 16px; }
 .sim-ctrl select { flex: 1 1 0; width: 0; min-width: 0; }
 .sim-ctrl input[type="number"] { width: 58px; flex: none; }
 .sim-ctrl .sim-unit, .sim-ctrl .sim-del { flex: none; }
+
+/* 프로젝트 목록 (index.html) */
+.hub h2 { margin: 0 0 16px; font-size: 22px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .cards { grid-template-columns: 1fr; } }
+.pcard { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; color: var(--ink); text-decoration: none; transition: border-color .15s; }
+.pcard:hover { border-color: var(--s1); }
+.pcard.wide { grid-column: 1 / -1; }
+.pcard img, .pcard-ph { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.pcard-ph { display: grid; place-items: center; background: var(--surface-2); color: var(--muted); font-size: 28px; font-weight: 700; letter-spacing: .04em; }
+.pcard-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.pcard-meta { margin: 0; font-size: 13px; color: var(--muted); }
+.pcard h3 { margin: 2px 0 6px; font-size: 20px; }
+.pcard p { margin: 0; font-size: 15px; }
+.pcard .pcard-team { margin-top: 8px; font-size: 13px; color: var(--muted); }
+.pcard-go { margin-top: auto; padding-top: 12px; font-size: 14px; font-weight: 600; color: var(--s1); }
+
+/* 스터디 페이지 (study.html) */
+.ph { aspect-ratio: 16 / 10; border: 1px dashed var(--line); border-radius: 8px; background: var(--surface-2); display: grid; place-items: center; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.hist { width: 100%; border-collapse: collapse; font-size: 15px; }
+.hist th { text-align: left; font-size: 13px; color: var(--muted); font-weight: 500; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.hist td { padding: 10px; border-bottom: 1px solid var(--line); }
+.hist td:first-child { color: var(--muted); white-space: nowrap; }
+.fig > img { width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+.fig > img.narrow { max-width: 640px; margin: 0 auto; }
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+@media (max-width: 760px) { .quotes { grid-template-columns: 1fr; } }
+.quotes blockquote { margin: 0; padding: 12px 14px; background: var(--surface-2); border-left: 3px solid var(--s1); border-radius: 0 8px 8px 0; font-size: 14px; line-height: 1.65; color: var(--ink); }
+.rules-list { list-style: none; margin: 14px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); display: grid; gap: 8px; font-size: 14px; line-height: 1.6; }
+.rules-list b { display: block; font-size: 13px; color: var(--s1); }
+.learned { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 860px) { .learned { grid-template-columns: 1fr; } }
+.learned > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.learned h3 { margin: 0 0 6px; font-size: 16px; }
+.learned p { margin: 0; font-size: 15px; color: var(--muted); line-height: 1.7; }
